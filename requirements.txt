@@ -1,0 +1,6 @@
+pygame~=2.5.2
+requests~=2.31.0
+setuptools~=65.5.1
+pixabay~=0.0.5
+httpcore~=0.9.1
+easygoogletranslate~=0.0.4
